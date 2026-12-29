@@ -13,6 +13,8 @@ Einsteigerfreundliche Grundlagen für Linux-basierte NOC-Diagnose, SNMP-Prinzipi
 3. [SNMP-Grundlagen](03-snmp-monitoring.md)
 4. [Simulierte Monitoring-Ereignisse](sample-monitoring-events.csv)
 5. [Monitoring-Runbook](04-monitoring-runbook.md)
+6. [SNMP Interface Monitoring](10-snmp-interface-monitoring.md)
+7. [Linux Network Interface Troubleshooting](11-linux-network-interface-troubleshooting.md)
 
 ## Noch nicht umgesetzt
 
